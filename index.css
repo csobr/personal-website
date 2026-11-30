@@ -573,6 +573,19 @@ a.back-button:hover {
   max-width: min(420px, 100%);
 }
 
+.note-body img[src*='hilma-af-klint'],
+.note-body img[src*='chinese-opera-costume'] {
+  max-width: min(280px, 100%);
+  aspect-ratio: auto;
+}
+
+@media (max-width: 600px) {
+  .note-body img[src*='hilma-af-klint'],
+  .note-body img[src*='chinese-opera-costume'] {
+    margin: 0 auto;
+  }
+}
+
 .video-strip {
   display: none;
 }
