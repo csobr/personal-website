@@ -14,10 +14,6 @@
   --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)' opacity='0.5'/%3E%3C/svg%3E");
 }
 
-html:has(.notes) {
-  --bg: #ebebeb;
-}
-
 html {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
@@ -392,6 +388,51 @@ a.back-button:hover {
   aspect-ratio: 1;
   object-fit: cover;
   margin-bottom: 0;
+}
+
+.notes-frame {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: clamp(3rem, 9vw, 7rem) clamp(1.5rem, 9vw, 7rem);
+  background: #fff;
+}
+
+.notes-scrawl {
+  position: absolute;
+  inset: -10%;
+  font-family: var(--font-scrawl), cursive;
+  font-size: 40px;
+  line-height: 1.1;
+  word-spacing: 0.15em;
+  transform: rotate(-2deg);
+  color: #ff5a4f;
+  user-select: none;
+  pointer-events: none;
+}
+
+.notes-frame .brutalist-layout.bare {
+  position: relative;
+  grid-template-columns: minmax(0, 1fr);
+  width: fit-content;
+  max-width: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 1.5rem 0.5rem;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+.notes-frame .about-section {
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .notes-scrawl {
+    font-size: 26px;
+  }
 }
 
 .note-item {
