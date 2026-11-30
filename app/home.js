@@ -336,13 +336,7 @@ const Home = () => {
                 github
               </a>{' '}
               |{' '}
-              <a
-                href="https://www.linkedin.com/in/sihamhadi/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                linkedin
-              </a>
+              <a href="https://modestcuriosity.sihamhadi.com">writing</a>
             </p>
           </div>
           <div className="list-header">
