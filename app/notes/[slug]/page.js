@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { jost } from '../../../lib/fonts';
 import { getAllNotes, NOTES_URL } from '../../../lib/notes';
 
 const formatDate = (date) =>
@@ -30,6 +31,9 @@ export const generateMetadata = async ({ params }) => {
       title: note.title,
       siteName: 'Modest Curiosity',
       publishedTime: note.date,
+      ...(note.image && {
+        images: [{ url: `${NOTES_URL}${note.image.src}`, alt: note.image.alt }],
+      }),
     },
   };
 };
@@ -40,7 +44,7 @@ const NotePage = async ({ params }) => {
   if (!note) notFound();
 
   return (
-    <main className="brutalist-layout bare notes">
+    <main className={`brutalist-layout bare notes ${jost.variable}`}>
       <div className="right-column">
         <article className="note">
           <a className="back-button" href="/">
