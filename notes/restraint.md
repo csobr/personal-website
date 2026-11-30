@@ -11,7 +11,7 @@ Constraints force you off the obvious path. That's when you find the unexpected.
 
 In the material world, limits are imposed for you. Cost, access, resources. These force prioritization. Use them. Let scarcity sharpen your craft. The kid with the iPhone didn't choose restraint. Her environment did. She just made the film.
 
-In the digital world, creation is cheap and options infinite. With GenAI, for example, a one-sentence prompt to an LLM scatters through latent space like a drop in the ocean. What's returned is just as diffuse and general. Generous limits with a $200 plan mean vague prompts costs you your precious time. That's precisely when you push beyond the defaults. You get specific, you iterate, you learn what the model responds to.
+In the digital world, creation is cheap and options infinite. With GenAI, for example, a one-sentence prompt to an LLM scatters through latent space like a drop in the ocean. What's returned is just as diffuse and general. Generous limits with a $200 plan mean vague prompts cost you your precious time. That's precisely when you push beyond the defaults. You get specific, you iterate, you learn what the model responds to.
 
 But the deeper discipline is knowing when to stop, when to edit, when to choose. There's no need to share four variations. Pick the best one. Leave the rest.
 

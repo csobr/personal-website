@@ -17,7 +17,7 @@ But sitting with it, I started to wonder what grey offers instead. Nothing. Safe
 
 Aspirational decor makes choices. Oak-effect tables, leather-look chairs, gold curtains. It reaches for something. You can see what they wanted. And that’s what gets punished. Visible aspiration.
 
-Grey is meek, and that’s kinda off putting. There’s something charming about visible aspiration. Something I hadn’t considered before.
+Grey is meek, and that’s kinda off-putting. There’s something charming about visible aspiration. Something I hadn’t considered before.
 
 Nouveau riche with their shiny gold get mocked too, but at least they have resources. They can graduate from the shininess. The Jysk dining set is there to stay. When it falls apart, it’s back to flatpack land.
 
