@@ -13,8 +13,9 @@ AI music is catchy. The aunties of Instagram weeping and wailing to a song about
 
 I very much understand the intoxicating qualities of music. Al-Ghazali describes the ecstasy that listening can produce, overwhelming some listeners so that they cry out, weep, faint or tear their clothes without meaning to (Iḥyāʾ ʿUlūm al-Dīn, Book 18).
 
-Synthetic fabrication of suffering through silicon: if you paid money to a fake charity because you got hooked by AI-generated images of children in poverty, wouldn’t you be outraged? With AI music you’re paying with your attention. Then again, how much of today’s music can even come close to Here, My Dear?
+Synthetic fabrication of suffering through silicon: if you paid money to a fake charity because you got hooked by AI-generated images of children in poverty, wouldn’t you be outraged? With AI music you’re paying with your attention.
 
-It’s mostly mind-numbing gibberish, at least what tops the Spotify Wrapped charts.
+
+How much of today’s music can even come close to Here, My Dear? It’s mostly mind-numbing gibberish, at least what tops the Spotify Wrapped charts.
 
 It is important to keep in mind that people have different sensibilities. It’s insulting to suggest producing great music is merely an intelligence problem.

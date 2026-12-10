@@ -7,9 +7,11 @@ date: '2026-11-20'
 
 A Hilma af Klint artwork [sold at auction](https://rafphia.com/blog/the-most-expensive-swedish-painting-ever-sold-hilma-af-klint) yesterday evening for 108 million kronor, which converts to 12.7 million US dollars. For believers in numerology, those are interesting numbers.
 
-Some of the world’s most interesting artists are driven by spiritual beliefs in their artwork. Hilma af Klint was one of those artists.
+Some of histories most interesting artists are driven by spiritual beliefs in their artwork. Hilma af Klint was one of those artists.
 
-I think of how Chinese aesthetics are trending at the moment. What's particularly potent are the long silk jackets with a fur collar. The foundations of the design are rooted in Chinese culture and history. They carry deep symbolic meaning, with every color, motif, and embroidery pattern signaling a character's social rank, moral alignment, and fate to the audience. I'm always fascinated by the intentionality in everyday life. Even dumplings are delectably auspicious, shaped like ingots. Every time I eat them, I’m basically manifesting.
+I think of how Chinese aesthetics are trending at the moment. What's particularly potent are the long silk jackets with a fur collar. 
+
+The foundations of the design are rooted in Chinese culture and history. They carry deep symbolic meaning, with every color, motif, and embroidery pattern signaling a character's social rank, moral alignment, and fate to the audience. I'm always fascinated by the intentionality. Even dumplings are delectably auspicious, shaped like ingots. By eating them you're basically manifesting.
 
 ![A Peking opera performer in a pale yellow embroidered robe with long tasselled fringes and roundels of birds and peonies, wearing a jewelled phoenix crown and holding an open painted fan.](/images/notes/chinese-opera-costume.jpg)
 
@@ -17,7 +19,7 @@ I'm not that invested in discussions around cultural appropriation. I think it c
 
 What are the origins? What are the conditions that produced it? What is the meaning of it? What is the intention behind it?
 
-What I find fascinating is the things we adopt, the ideas we welcome, such as artworks, without thinking about the conditions that produced them. Hilma af Klint used spirits, what she called ‘High Masters’, to guide her work. What I understand to be jinn.
+What I find fascinating is the things we adopt, the ideas we welcome, such as artworks, without thinking about the conditions that produced them. Hilma af Klint used spirits, what she called ‘High Masters’, to guide her work. What I understand to be jinns.
 
 Whether a work of art is beautiful or simply fascinating, we can invite it in and introduce it to ourselves without understanding the means it took to create it or what it symbolizes. There’s an idea, maybe from individualism, that you decide what something means and completely divorce it from its origin. It happens in design all the time.
 
