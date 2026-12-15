@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import { jost } from '../../../lib/fonts';
-import { getAllNotes, NOTES_URL } from '../../../lib/notes';
+import { getAllNotes, NOTES_URL, summarize } from '../../../lib/notes';
 
 const formatDate = (date) =>
   new Date(date).toLocaleDateString('en-US', {
@@ -22,18 +22,30 @@ export const generateMetadata = async ({ params }) => {
   if (!note) return {};
 
   const url = `${NOTES_URL}/${note.slug}`;
+  const description = summarize(note.text);
+  const images = note.image
+    ? [{ url: `${NOTES_URL}${note.image.src}`, alt: note.image.alt }]
+    : undefined;
+
   return {
     title: { absolute: `${note.title} | Modest Curiosity` },
+    description,
     alternates: { canonical: url },
     openGraph: {
       type: 'article',
       url,
       title: note.title,
+      description,
       siteName: 'Modest Curiosity',
       publishedTime: note.date,
-      ...(note.image && {
-        images: [{ url: `${NOTES_URL}${note.image.src}`, alt: note.image.alt }],
-      }),
+      authors: ['Siham Hadi'],
+      images,
+    },
+    twitter: {
+      card: note.image ? 'summary_large_image' : 'summary',
+      title: note.title,
+      description,
+      images,
     },
   };
 };
@@ -43,9 +55,32 @@ const NotePage = async ({ params }) => {
   const note = findNote(slug);
   if (!note) notFound();
 
+  const url = `${NOTES_URL}/${note.slug}`;
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: note.title,
+    description: summarize(note.text),
+    url,
+    mainEntityOfPage: url,
+    datePublished: note.date,
+    ...(note.image && { image: `${NOTES_URL}${note.image.src}` }),
+    author: {
+      '@type': 'Person',
+      '@id': 'https://sihamhadi.com/#person',
+      name: 'Siham Hadi',
+      url: 'https://sihamhadi.com',
+    },
+    isPartOf: { '@type': 'Blog', name: 'Modest Curiosity', url: NOTES_URL },
+  };
+
   return (
     <main className={`brutalist-layout bare notes ${jost.variable}`}>
       <div className="right-column">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <article className="note">
           <a className="back-button" href="/">
             Back

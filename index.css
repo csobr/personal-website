@@ -147,6 +147,7 @@ a:hover {
 
 /* About */
 .about-section {
+  display: flow-root;
   margin-bottom: 2rem;
   font-size: 15px;
   line-height: 1.618;
@@ -162,6 +163,21 @@ a:hover {
 
 .about-section p {
   margin-bottom: 0.75rem;
+}
+
+.portrait {
+  float: left;
+  width: 140px;
+  height: auto;
+  margin: 0.25rem 1.25rem 0.75rem 0;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 480px) {
+  .portrait {
+    width: 100px;
+    margin-right: 1rem;
+  }
 }
 
 /* Work Details */

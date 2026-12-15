@@ -10,6 +10,13 @@ export const metadata = {
     url: NOTES_URL,
     title: 'Modest Curiosity',
     siteName: 'Modest Curiosity',
+    description: 'Notes on design, taste, objects and making.',
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Modest Curiosity',
+    description: 'Notes on design, taste, objects and making.',
+    images: [],
   },
 };
 
