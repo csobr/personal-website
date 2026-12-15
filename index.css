@@ -425,7 +425,7 @@ a.back-button:hover {
   line-height: 1.1;
   word-spacing: 0.15em;
   transform: rotate(-2deg);
-  color: #ff5a4f;
+  color: #000;
   user-select: none;
   pointer-events: none;
 }
