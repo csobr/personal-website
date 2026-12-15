@@ -323,7 +323,7 @@ const Home = () => {
               fetchPriority="high"
             />
             <h1>Siham Hadi</h1>
-            <p className="greeting">Greetings, visitor!</p>
+            <p className="greeting">Greetings, visitor.</p>
             <p>
               I am a developer who enjoys exploring and building applications at
               the intersection of cutting-edge technology, design, and business.
