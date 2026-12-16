@@ -333,18 +333,11 @@ const Home = () => {
               I write software and design everything I make, from apps to
               furniture. I'm the founder of{' '}
               <a href="https://rafphia.com">Rafphia</a>, an intelligent antique
-              and vintage scout, and I keep notes on taste, objects and making.
-            </p>
-            <p>
-              <a
-                href="https://github.com/csobr"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                github
-              </a>{' '}
-              |{' '}
-              <a href="https://modestcuriosity.sihamhadi.com">writing</a>
+              and vintage scout, and I write some of my thoughts on my blog,{' '}
+              <a href="https://modestcuriosity.sihamhadi.com">
+                Modest Curiosity
+              </a>
+              .
             </p>
           </div>
           <div className="list-header">
