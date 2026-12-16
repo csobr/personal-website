@@ -166,17 +166,41 @@ a:hover {
 }
 
 .portrait {
+  position: relative;
   float: left;
   width: 140px;
-  height: auto;
   margin: 0.25rem 1.25rem 0.75rem 0;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+  padding: 6px;
+  background: #f3efe6;
+  box-shadow:
+    0 0 0 1px rgba(60, 45, 30, 0.12),
+    0 1px 3px rgba(60, 45, 30, 0.18);
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: sepia(0.2) contrast(1.03) brightness(0.98);
+}
+
+.portrait::after {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  box-shadow: inset 0 0 20px rgba(35, 22, 10, 0.4);
+  pointer-events: none;
 }
 
 @media (max-width: 480px) {
   .portrait {
     width: 100px;
     margin-right: 1rem;
+    padding: 4px;
+  }
+
+  .portrait::after {
+    inset: 4px;
   }
 }
 

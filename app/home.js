@@ -312,16 +312,17 @@ const Home = () => {
         )}
         <div className="left-column">
           <div className="about-section">
-            <Image
-              className="portrait"
-              src="/images/siham-hadi.png"
-              alt="Portrait of Siham Hadi"
-              width={1152}
-              height={1877}
-              sizes="(max-width: 480px) 100px, 140px"
-              loading="eager"
-              fetchPriority="high"
-            />
+            <span className="portrait">
+              <Image
+                src="/images/siham-hadi.png"
+                alt="Portrait of Siham Hadi"
+                width={1152}
+                height={1877}
+                sizes="(max-width: 480px) 100px, 140px"
+                loading="eager"
+                fetchPriority="high"
+              />
+            </span>
             <h1>Siham Hadi</h1>
             <p className="greeting">Greetings, visitor.</p>
             <p>
