@@ -1,4 +1,5 @@
 import { getAllNotes, NOTES_URL } from '../lib/notes';
+import { allProjects } from '../lib/projects';
 
 export default function sitemap() {
   const notes = getAllNotes();
@@ -11,6 +12,14 @@ export default function sitemap() {
       priority: 1.0,
       images: ['https://sihamhadi.com/images/siham-hadi.png'],
     },
+    ...allProjects().map((project) => ({
+      url: `https://sihamhadi.com/projects/${project.slug}`,
+      changeFrequency: 'yearly',
+      priority: 0.8,
+      ...(project.thumbnail && {
+        images: [`https://sihamhadi.com${project.thumbnail}`],
+      }),
+    })),
     {
       url: NOTES_URL,
       lastModified: notes[0]?.date ? new Date(notes[0].date) : new Date(),
