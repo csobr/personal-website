@@ -58,7 +58,6 @@ export const metadata = {
     title: 'Siham Hadi',
     description:
       'Siham Hadi is a Software Developer and Designer specializing in frontend development, UI/UX design, and full-stack web applications.',
-    creator: '@sihamhadi',
     images: ['/og.png'],
   },
   robots: {
