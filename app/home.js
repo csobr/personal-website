@@ -65,32 +65,32 @@ const Home = () => {
   }, [lightboxImage]);
 
   useEffect(() => {
-    console.log(`
-                 M
-                 ' \`
-                |  :|\`-._
-                |  :|\`-._\`-._
-               /   ::\\   \`-._\`-._
-              /     ::\\      \`-(_)
-             |_________|      / /
-                 \`-'         / /
-                            / /
-                           / /
-                          / /
-         ________________/ _&_______
-        /8P'             \`'      S/
-       /P'        ____________   /
-      /'  /\\     /           /   /
-     /  . \\ \\   /           /   /
-    /  //  \\ \\ /           /   /
-   /  //    \\ \\___________/   /
-  / ///      \\ \\       __    /
- /8 \`'        \\/      /_/  ./
-/88b.____________________.8/
+    const colors = { t: '#222', g: '#808080', y: '#d4d4d4' };
+    const quilt = ['tgyt', 'ytgy', 'gytg'];
+    const flowers = ['   *      ', '    `~*   ', '  ~*      '];
+    const patch = '          ';
+    let text = '';
+    const styles = [];
 
-   a long love for craftsmanship.
-    sihamhadi.com/slojd.jpg
-    `);
+    quilt.forEach((row, r) => {
+      for (let line = 0; line < 3; line++) {
+        [...row].forEach((color, col) => {
+          text += `%c${r === 1 && col === 1 ? flowers[line] : patch}`;
+          styles.push(
+            `background:${colors[color]};color:#f2f2f2;padding:3px 0;font-family:monospace`
+          );
+        });
+        text += '%c\n';
+        styles.push('');
+      }
+    });
+
+    console.log(
+      `${text}\n%ca cushion I sewed in slöjd class, 2006.\na long love for craftsmanship.`,
+      ...styles,
+      'font-family:monospace'
+    );
+    console.log('see the original: https://sihamhadi.com/slojd.jpg');
   }, []);
 
   const BG_LIMIT = 140;
