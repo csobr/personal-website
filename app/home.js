@@ -326,17 +326,14 @@ const Home = () => {
             <h1>Siham Hadi</h1>
             <p className="greeting">Greetings, visitor.</p>
             <p>
-              I am a developer who enjoys exploring and building applications at
-              the intersection of cutting-edge technology, design, and business.
+              I'm drawn to cutting-edge technology, but also to old things. Most
+              of my work lives somewhere between the two.
             </p>
             <p>
-              "Be curious and go deeper" is a motto I strive to live by. It
-              embodies my commitment to continuous learning and exploration,
-              both personally and professionally.
-            </p>
-            <p>
-              I'm the founder of <a href="https://rafphia.com">Rafphia</a>, an
-              intelligent antique and vintage scout.
+              I write software and design everything I make, from apps to
+              furniture. I'm the founder of{' '}
+              <a href="https://rafphia.com">Rafphia</a>, an intelligent antique
+              and vintage scout, and I keep notes on taste, objects and making.
             </p>
             <p>
               <a
