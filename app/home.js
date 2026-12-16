@@ -45,9 +45,21 @@ const Home = () => {
     });
   };
 
+  const projectPath = (work) =>
+    `/projects/${work === 'current' ? current.slug : work.slug}`;
+
   const setSelectedWork = (work) => {
-    const slug = work === 'current' ? current.slug : work?.slug;
-    window.history.pushState(null, '', slug ? `/projects/${slug}` : '/');
+    window.history.pushState(null, '', work ? projectPath(work) : '/');
+  };
+
+  const handleWorkClick = (e, work) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0)
+      return;
+    e.preventDefault();
+    const isOpen = selectedWork === work;
+    setSelectedWork(isOpen ? null : work);
+    setFootage(false);
+    if (!isOpen) scrollToRightColumn();
   };
 
   useEffect(() => {
@@ -235,35 +247,31 @@ const Home = () => {
           </div>
           <ul className="work-list grid-two">
             <li>
-              <button
+              <a
+                href={projectPath('current')}
                 className={`work-item ${
                   selectedWork === 'current' ? 'active' : ''
                 }`}
-                onClick={() => {
-                  setSelectedWork(
-                    selectedWork === 'current' ? null : 'current'
-                  );
-                  setFootage(false);
-                  if (selectedWork !== 'current') scrollToRightColumn();
-                }}
+                aria-current={selectedWork === 'current' ? 'page' : undefined}
+                onClick={(e) => handleWorkClick(e, 'current')}
               >
                 [current] Rafphia
-              </button>
+              </a>
               <p className="list-excerpt">
                 Intelligent antique and vintage scout
               </p>
             </li>
             {works.map((work) => (
               <li key={work.id}>
-                <button
+                <a
+                  href={projectPath(work)}
                   className={`work-item ${
                     selectedWork?.id === work.id ? 'active' : ''
                   }`}
-                  onClick={() => {
-                    setSelectedWork(selectedWork?.id === work.id ? null : work);
-                    setFootage(false);
-                    if (selectedWork?.id !== work.id) scrollToRightColumn();
-                  }}
+                  aria-current={
+                    selectedWork?.id === work.id ? 'page' : undefined
+                  }
+                  onClick={(e) => handleWorkClick(e, work)}
                 >
                   {selectedWork?.id === work.id ? (
                     <span title="Sunsetted project">🌥️ </span>
@@ -271,7 +279,7 @@ const Home = () => {
                     ''
                   )}
                   [{work.year}] {work.title}
-                </button>
+                </a>
                 <p className="list-excerpt">{work.description || work.role}</p>
               </li>
             ))}

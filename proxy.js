@@ -26,7 +26,7 @@ const route = (request) => {
   return NextResponse.next()
 }
 
-export function middleware(request) {
+export function proxy(request) {
   const response = route(request)
 
   // Add X-Robots-Tag header
