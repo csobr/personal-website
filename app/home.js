@@ -228,8 +228,6 @@ const Home = () => {
       year: '2016',
       title: 'Furniture',
       thumbnail: '/images/furniture/rafphia-sinehuette--tied.png',
-      description:
-        'My furniture designs — from early 3D visualization studies to pieces produced today.',
       role: 'Design & 3D Visualization',
       link: null,
       sections: [
@@ -237,7 +235,7 @@ const Home = () => {
           title: 'Rafphia + Siham',
           year: '2026',
           description:
-            'The Sinehuette series — a set of bedside and side tables designed and visualized for Rafphia.',
+            'The Sinehuette series, a set of bedside and side tables designed and visualized with Rafphia.',
           images: [
             '/images/furniture/rafphia-sinehuette--tied.png',
             '/images/furniture/rafphia-sinehuette-gallery.png',
@@ -382,7 +380,9 @@ const Home = () => {
                   )}
                   [{work.year}] {work.title}
                 </button>
-                <p className="list-excerpt">{work.description}</p>
+                <p className="list-excerpt">
+                  {work.description || work.role}
+                </p>
               </li>
             ))}
           </ul>
@@ -444,7 +444,9 @@ const Home = () => {
                   {selectedWork.role && (
                     <p className="work-role">{selectedWork.role}</p>
                   )}
-                  <p className="work-description">{selectedWork.description}</p>
+                  {selectedWork.description && (
+                    <p className="work-description">{selectedWork.description}</p>
+                  )}
                   {selectedWork.link && (
                     <a
                       href={selectedWork.link}

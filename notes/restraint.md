@@ -3,7 +3,7 @@ title: 'Restraint'
 date: '2025-12-27'
 ---
 
-![A cyanotype-toned Dutch still life — candle, fruit bowl, game bird and lobster on a draped table — overrun with tangled cables, a laptop, a tablet and a phone.](/images/notes/constraintandrestraint.webp)
+![A cyanotype-toned Dutch still life (candle, fruit bowl, game bird and lobster on a draped table) overrun with tangled cables, a laptop, a tablet and a phone.](/images/notes/constraintandrestraint.webp)
 
 A kid in the Global South picks up an iPhone and shoots a short film for YouTube. No crew, no budget, no gear. Just the phone. A younger brother bouncing window light off a bedsheet. The result is beautifully composed. The single camera forced her to think harder about framing. With only a brother as crew, every shot had to be simple enough to pull off before he got impatient. The limitations didn't diminish the work. They shaped it.
 

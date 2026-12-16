@@ -11,7 +11,7 @@ Cory Doctorow described the modern internet as "five giant websites filled with 
 
 Cereal-box curation, as I like to call it. Everyone's a curator of the 4U page. There's a 4U page for every micro-aesthetic.
 
-![A mock prediction market titled "Will Poetcore be in your saved pins by March?" — Yes and No contracts priced at $213 and $87, a 47% chance line charted from October to January, and 2.3M saves this month in trend data.](/images/notes/harmshi.webp)
+![A mock prediction market titled "Will Poetcore be in your saved pins by March?", with Yes and No contracts priced at $213 and $87, a 47% chance line charted from October to January, and 2.3M saves this month in trend data.](/images/notes/harmshi.webp)
 
 By the time it reaches you, it's echo. You register it. You apply it. Now it's noise. You alongside ten thousand others. Another data point in the trend report.
 
