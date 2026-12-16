@@ -234,7 +234,7 @@ const Home = () => {
             <p>
               I write software and design everything I make, from apps to
               furniture. I'm the founder of{' '}
-              <a href="https://rafphia.com">Rafphia</a>, an intelligent antique
+              <a href="https://rafphia.com">Rafphia</a>, an AI-native antique
               and vintage scout, and I write some of my thoughts on my blog,{' '}
               <a href="https://modestcuriosity.sihamhadi.com">
                 Modest Curiosity
@@ -258,7 +258,7 @@ const Home = () => {
                 [current] Rafphia
               </a>
               <p className="list-excerpt">
-                Intelligent antique and vintage scout
+                AI-native antique and vintage scout
               </p>
             </li>
             {works.map((work) => (
@@ -300,7 +300,7 @@ const Home = () => {
               <button className="back-button" onClick={handleBackClick}>
                 Back
               </button>
-              <p>Intelligent antique and vintage scout</p>
+              <p>AI-native antique and vintage scout</p>
               <p>
                 <a
                   href="https://rafphia.com/blog"
