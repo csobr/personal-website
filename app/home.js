@@ -86,11 +86,11 @@ const Home = () => {
     });
 
     console.log(
-      `${text}\n%ca cushion I sewed in slöjd class, 2006.\na long love for craftsmanship.`,
+      `${text}\n%ca cushion I sewed in slöjd class, 2006.`,
       ...styles,
       'font-family:monospace'
     );
-    console.log('see the original: https://sihamhadi.com/slojd.jpg');
+    console.log('https://sihamhadi.com/slojd.jpg');
   }, []);
 
   const BG_LIMIT = 140;
