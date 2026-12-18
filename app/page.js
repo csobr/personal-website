@@ -13,9 +13,9 @@ const jsonLd = {
       familyName: 'Hadi',
       url: SITE_URL,
       image: `${SITE_URL}/images/siham-hadi.png`,
-      jobTitle: ['Software Developer', 'UI/UX Designer', 'Frontend Developer'],
+      jobTitle: 'Frontend Engineer & Designer',
       description:
-        'Siham Hadi is a Software Developer and Designer specializing in frontend development, UI/UX design, and full-stack applications. Experienced in JavaScript, React, and Next.js.',
+        'Siham Hadi is a frontend engineer and designer. Experienced in JavaScript, React, Next.js and UI/UX design.',
       knowsAbout: [
         'JavaScript',
         'React',
@@ -45,7 +45,7 @@ const jsonLd = {
       url: SITE_URL,
       name: 'Siham Hadi',
       description:
-        'Official website of Siham Hadi, Software Developer and Designer showcasing web applications, UI/UX design projects, and creative work.',
+        'Official website of Siham Hadi, frontend engineer and designer showcasing web applications, UI/UX design projects, and creative work.',
       inLanguage: 'en-US',
       publisher: { '@id': `${SITE_URL}/#person` },
     },

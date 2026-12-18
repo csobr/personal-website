@@ -33,6 +33,7 @@ const Home = () => {
   const touchedFootage = useRef(false);
   const dragRef = useRef(null);
   const [lightboxImage, setLightboxImage] = useState(null);
+  const [email, setEmail] = useState(null);
   const rightColumnRef = useRef(null);
 
   const setFootage = (playing) => {
@@ -61,6 +62,11 @@ const Home = () => {
     setFootage(false);
     if (!isOpen) scrollToRightColumn();
   };
+
+  // Assembled after load so the address never appears in the HTML scrapers read.
+  useEffect(() => {
+    setEmail(['siham.hadi', 'live.se'].join('@'));
+  }, []);
 
   useEffect(() => {
     if (!selectedWork) return;
@@ -240,6 +246,10 @@ const Home = () => {
                 Modest Curiosity
               </a>
               .
+            </p>
+            <p className="contact-row">
+              <a href="https://github.com/csobr">GitHub</a>
+              <a href={email ? `mailto:${email}` : undefined}>Contact</a>
             </p>
           </div>
           <div className="list-header">

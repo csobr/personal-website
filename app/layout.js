@@ -3,16 +3,19 @@ import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
   title: {
-    default: 'Siham Hadi',
+    default: 'Siham Hadi · Frontend Engineer & Designer',
     template: '%s | Siham Hadi',
   },
   description:
-    'Siham Hadi is a Software Developer and Designer specializing in frontend development, UI/UX design, and full-stack web applications. Explore selected creative projects and design work.',
+    'Siham Hadi is a frontend engineer and designer. React, Next.js, UI/UX design and full-stack web applications. Explore selected creative projects and design work.',
   keywords: [
     'Siham Hadi',
     'Siham Hadi Developer',
     'Siham Hadi Designer',
     'Founder',
+    'Frontend Engineer',
+    'Design Engineer',
+    'Product Engineer',
     'Software Developer',
     'Frontend Developer',
     'Web Developer',
@@ -34,9 +37,9 @@ export const metadata = {
   openGraph: {
     type: 'profile',
     url: 'https://sihamhadi.com',
-    title: 'Siham Hadi',
+    title: 'Siham Hadi · Frontend Engineer & Designer',
     description:
-      'Siham Hadi is a Software Developer and Designer specializing in frontend development, UI/UX design, and full-stack web applications. Explore selected creative projects and design work.',
+      'Siham Hadi is a frontend engineer and designer. React, Next.js, UI/UX design and full-stack web applications. Explore selected creative projects and design work.',
     siteName: 'Siham Hadi',
     locale: 'en_US',
     images: [
@@ -55,9 +58,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Siham Hadi',
+    title: 'Siham Hadi · Frontend Engineer & Designer',
     description:
-      'Siham Hadi is a Software Developer and Designer specializing in frontend development, UI/UX design, and full-stack web applications.',
+      'Siham Hadi is a frontend engineer and designer. React, Next.js, UI/UX design and full-stack web applications.',
     images: ['/og.png'],
   },
   robots: {
