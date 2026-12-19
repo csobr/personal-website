@@ -1,21 +1,23 @@
 import { jost, scrawl } from '../../lib/fonts';
 import { getAllNotes, NOTES_URL } from '../../lib/notes';
 
+const DESCRIPTION = 'Stories and arguments through design and culture.';
+
 export const metadata = {
   title: { absolute: 'Modest Curiosity' },
-  description: 'Notes on design, taste, objects and making.',
+  description: DESCRIPTION,
   alternates: { canonical: NOTES_URL },
   openGraph: {
     type: 'website',
     url: NOTES_URL,
     title: 'Modest Curiosity',
     siteName: 'Modest Curiosity',
-    description: 'Notes on design, taste, objects and making.',
+    description: DESCRIPTION,
   },
   twitter: {
     card: 'summary',
     title: 'Modest Curiosity',
-    description: 'Notes on design, taste, objects and making.',
+    description: DESCRIPTION,
     images: [],
   },
 };
@@ -32,6 +34,7 @@ const NotesIndex = () => {
         <div className="left-column">
           <div className="about-section">
             <h1>Modest Curiosity</h1>
+            <p>{DESCRIPTION}</p>
           </div>
           <p className="list-heading">Notes</p>
           <ul className="work-list expanded">
