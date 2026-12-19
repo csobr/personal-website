@@ -366,17 +366,18 @@ a.back-button:hover {
 }
 
 .note-body {
-  font-size: 14px;
+  font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  font-size: 16px;
   line-height: 1.7;
 }
 
 .note-body h2 {
-  font-size: 15px;
+  font-size: 18px;
   margin: 2rem 0 0.75rem;
 }
 
 .note-body h3 {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   margin: 1.5rem 0 0.5rem;
 }
