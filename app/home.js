@@ -232,7 +232,9 @@ const Home = () => {
               />
             </span>
             <h1>Siham Hadi</h1>
-            <p className="greeting">Greetings, visitor.</p>
+            <p className="greeting">
+              <span>Greetings, visitor.</span>
+            </p>
             <p>
               I'm drawn to cutting-edge technology, but also to old things. Most
               of my work lives somewhere between the two.
@@ -256,7 +258,7 @@ const Home = () => {
             <p className="list-heading">Projects</p>
           </div>
           <ul className="work-list grid-two">
-            <li>
+            <li style={{ '--i': 0 }}>
               <a
                 href={projectPath('current')}
                 className={`work-item ${
@@ -271,8 +273,8 @@ const Home = () => {
                 AI-native antique and vintage scout
               </p>
             </li>
-            {works.map((work) => (
-              <li key={work.id}>
+            {works.map((work, index) => (
+              <li key={work.id} style={{ '--i': index + 1 }}>
                 <a
                   href={projectPath(work)}
                   className={`work-item ${

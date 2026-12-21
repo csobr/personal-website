@@ -751,3 +751,91 @@ a.back-button:hover {
     display: none;
   }
 }
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes develop {
+  from {
+    filter: sepia(0.9) brightness(1.6) contrast(0.6) blur(2px);
+  }
+}
+
+@keyframes type {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+:is(.about-section, .note) > :nth-child(2) {
+  --i: 1;
+}
+:is(.about-section, .note) > :nth-child(3) {
+  --i: 2;
+}
+:is(.about-section, .note) > :nth-child(4) {
+  --i: 3;
+}
+:is(.about-section, .note) > :nth-child(5) {
+  --i: 4;
+}
+:is(.about-section, .note) > :nth-child(6) {
+  --i: 5;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .brutalist-layout {
+    animation: rise 1200ms var(--ease-out) backwards;
+  }
+
+  :is(.about-section, .note) > * {
+    animation: rise 1200ms var(--ease-out) backwards;
+    animation-delay: calc(250ms + var(--i, 0) * 140ms);
+  }
+
+  .portrait img {
+    animation: develop 3200ms ease-out 2300ms backwards;
+  }
+
+  .greeting span {
+    display: inline-block;
+    animation: type 1600ms steps(19, end) 700ms backwards;
+  }
+
+  .list-header,
+  .notes .list-heading {
+    animation: rise 1200ms var(--ease-out) 950ms backwards;
+  }
+
+  .work-list li {
+    animation: rise 1000ms var(--ease-out) backwards;
+    animation-delay: calc(1050ms + var(--i, 0) * 90ms);
+  }
+
+  .sheet-toggle {
+    animation: fade 1000ms ease-out 1800ms backwards;
+  }
+
+  .video-pane,
+  .video-strip {
+    animation: fade 2400ms ease-out 400ms backwards;
+  }
+
+  .notes-scrawl {
+    animation: fade 2800ms ease-out backwards;
+  }
+}

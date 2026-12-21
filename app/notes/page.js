@@ -38,8 +38,8 @@ const NotesIndex = () => {
           </div>
           <p className="list-heading">Notes</p>
           <ul className="work-list expanded">
-            {notes.map((note) => (
-              <li key={note.slug}>
+            {notes.map((note, index) => (
+              <li key={note.slug} style={{ '--i': index }}>
                 <a className="work-item note-item" href={`/${note.slug}`}>
                   {note.image ? (
                     <img className="note-thumb" src={note.image.src} alt="" />
